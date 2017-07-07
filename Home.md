@@ -1,10 +1,7 @@
 Welcome to the zdd wiki!
 ## simple install
-rake compile
 
-rake build
-
-rake install
+gem install nysol-zdd
 
 ## usage
 require 'nysol/zdd'
